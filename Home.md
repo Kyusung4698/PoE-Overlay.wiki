@@ -11,10 +11,10 @@ A module compiles common features together. Please click on the name below to en
     * Graph to display distributions
     * Exchange rates for common items
     * Currency conversion on the fly
-    * Multi-Language Support
+    * Multi-Language support
     * **1-Click** price tagging
 * [[Command]]
-    * In-Game commands to customisable hotkeys
+    * In-Game commands bound to customisable hotkeys
 * [[Map]]
     * Information (Layout, Bosses, Items, ...)
     * Stat Warnings

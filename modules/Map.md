@@ -1,10 +1,10 @@
 The map modules provides a game look-alike ui for additional map information such as layout rating, boss rating and customisable stat warnings!
 
-### Features
+## Features
 
 [[/img/map_info.png]]
 
-#### Info
+### Info
 
 * Layout Rating (A,B,C)
     * **A**: The map has a consistent layout that can be reliably fully cleared with no backtracking.
@@ -21,7 +21,7 @@ The map modules provides a game look-alike ui for additional map information suc
 
 These information are provided by [PoE Wiki/Map](https://pathofexile.gamepedia.com/Map). The wiki entry can be opened by clicking on the bosses/items text.
 
-#### Stat Warnings
+### Stat Warnings
 
 All stat warnings are customisable and therefore adaptable to your character!
 
