@@ -1,7 +1,18 @@
 The evaluate module provides a game look-alike ui for the evaluation of items. Using the data of [official trade site](https://www.pathofexile.com/trade) and [poe ninja](https://poe.ninja/).
 
-
 <!-- TOC -->
+- [Features](#features)
+  * [Evaluate](#evaluate)
+    + [Properties](#properties)
+    + [Sockets](#sockets)
+    + [Stats](#stats)
+    + [States](#states)
+    + [Exchange Rate](#exchange-rate)
+    + [Figures](#figures)
+    + [Graph](#graph)
+    + [Fast-Tagging](#fast-tagging)
+  * [Evaluate Translate](#evaluate-translate)
+- [Settings](#settings)
 <!-- /TOC -->
 
 ## Features
@@ -60,8 +71,6 @@ These are grouped stats from different types. As they do not exist as game data 
 
 Veiled, Influences and Corrupted are added by default.
 
-### Values
-
 #### Exchange Rate
 
 [[/img/evaluate_exchange_rate.png]]<br>
@@ -91,7 +100,7 @@ Clicking the currency icon will open the search in an in-game browser. Holding `
 [[/img/evaluate_figures_exa.png]]<br>
 Also you can switch the displayed currency by scrolling while hovering the currency icon.
 
-### Graph
+#### Graph
 
 [[/img/evaluate_graph.png]]
 
@@ -112,3 +121,5 @@ Same features as above but the item is translated.
 [[/img/evaluate_translate.png]]<br>
 
 ## Settings
+
+// TODO
