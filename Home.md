@@ -1,4 +1,4 @@
-# Welcome to the PoE-Overlay Wiki
+# Welcome to the PoE-Overlay Wiki!
 
 [[/img/banner.png]]
 
