@@ -1,4 +1,4 @@
-The evaluate module provides a game look-alike ui for the evaluation of items. Using data from the [official trade site](https://www.pathofexile.com/trade) and [poe ninja](https://poe.ninja/).
+The evaluate module provides a game look-alike ui for the evaluation of items. Using the data of [official trade site](https://www.pathofexile.com/trade) and [poe ninja](https://poe.ninja/).
 
 
 <!-- TOC -->
@@ -42,17 +42,23 @@ Sockets can be added as filter by clicking on the socket. To select all at once 
 
 #### Stats
 
-##### Groups
+[[/img/evaluate_mod_range.gif]]<br>
+
+* In order to modify the range you scroll while hovering. 
+    * Holding `Alt` will change the step size to 0.1
+    * Holding `Shift` will change the step size to 5
+* Value can be enable by `Right Click`
+* Value can be reseted by `Wheel Click`
 
 ##### Pseudo
 
+These are grouped stats from different types. As they do not exist as game data they are manually mapped. Therefore not all are support for now.
+
 #### States
 
-Veiled and Corrupted states are added by default.
+[[/img/evaluate_veiled.gif]]<br>
 
-#### Influences
-
-Influences are added by default.
+Veiled, Influences and Corrupted are added by default.
 
 ### Values
 
@@ -83,12 +89,26 @@ On high-priced items the exalted value is displayed
 Clicking the currency icon will open the search in an in-game browser. Holding `Ctrl` while clicking opens the default browser instead.
 
 [[/img/evaluate_figures_exa.png]]<br>
-you can switch the displayed currency by scrolling while hovering the currency icon.
+Also you can switch the displayed currency by scrolling while hovering the currency icon.
 
 ### Graph
 
 [[/img/evaluate_graph.png]]
 
+* x-axis currency amount
+* y-axis items count per currency amount
+* hovering the bar will display the total amount
 
+#### Fast-Tagging
+
+[[/img/evaluate_tagging.gif]]<br>
+
+Items inside a premium stash tab can be fast tagged by clicking on the desired bar.
+
+### Evaluate Translate
+
+Same features as above but the item is translated.
+
+[[/img/evaluate.png]]<br>
 
 ## Settings
