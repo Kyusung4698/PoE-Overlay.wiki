@@ -96,7 +96,7 @@ Also you can switch the displayed currency by scrolling while hovering the curre
 [[/img/evaluate_graph.png]]
 
 * x-axis currency amount
-* y-axis items count per currency amount
+* y-axis item count per currency amount
 * hovering the bar will display the total amount
 
 #### Fast-Tagging
@@ -109,6 +109,6 @@ Items inside a premium stash tab can be fast tagged by clicking on the desired b
 
 Same features as above but the item is translated.
 
-[[/img/evaluate.png]]<br>
+[[/img/evaluate_translate.png]]<br>
 
 ## Settings
