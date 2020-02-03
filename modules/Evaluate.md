@@ -54,8 +54,6 @@ Influences are added by default.
 
 #### Exchange Rate
 
-##### Common Items
-
 [[/img/evaluate_exchange_rate.png]]<br>
 The exchange rate is displayed by using data of the last 7 days.
 
