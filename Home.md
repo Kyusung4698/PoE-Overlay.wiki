@@ -1,5 +1,3 @@
-# Welcome to the PoE-Overlay Wiki!
-
 [[/img/banner.png]]
 
 ## Modules
