@@ -8,9 +8,9 @@ The evaluate module provides a game look-alike ui for the evaluation of items. U
 
 ### Evaluate
 
-[[/img/evaluate_rare_small.png]]
-
 #### Properties
+
+[[/img/evaluate_exchange_props.png]]
 
 ##### DPS
 
@@ -21,6 +21,8 @@ DPS values are calculated and displayed.
 * Elemental DPS
 
 ##### Item Level
+
+[[/img/evaluate_exchange_props_lvl.png]]<br>
 
 The item level is filterable by range which can be changed by scrolling while hovering. This can also be added by default param in the settings.
 
@@ -33,6 +35,8 @@ The Gem-Level and Quality are filterable by range. Map-Tier uses the exact value
 All additional properties are displayed and are filterable with the exact value on click.
 
 #### Sockets
+
+[[/img/evaluate_exchange_sockets.png]]<br>
 
 Sockets can be added as filter by clicking on the socket. To select all at once you can hold `Shift` while clicking. The same applies to links. Also both can be added by defaults as well.
 
@@ -58,7 +62,7 @@ Influences are added by default.
 The exchange rate is displayed by using data of the last 7 days.
 
 [[/img/evaluate_exchange_rate_switch.png]]<br>
-The amount can be switched by clicking the icon.
+The amount can be switched by clicking the arrow icon.
 
 ##### Currency
 
@@ -77,6 +81,9 @@ On high-priced items the exalted value is displayed
 * Mode - The most common value.
 
 Clicking the currency icon will open the search in an in-game browser. Holding `Ctrl` while clicking opens the default browser instead.
+
+[[/img/evaluate_figures_exa.png]]<br>
+you can switch the displayed currency by scrolling while hovering the currency icon.
 
 ### Graph
 
