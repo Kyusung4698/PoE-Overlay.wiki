@@ -56,18 +56,18 @@ Influences are added by default.
 
 ##### Common Items
 
-[[/img/evaluate_exchange_rate.png]]
+[[/img/evaluate_exchange_rate.png]]<br>
 The exchange rate is displayed by using data of the last 7 days.
 
-[[/img/evaluate_exchange_rate_switch.png]]
+[[/img/evaluate_exchange_rate_switch.png]]<br>
 The amount can be switched by clicking the icon.
 
 ##### Currency
 
-[[/img/evaluate_exchange_rate_exa.png]]
+[[/img/evaluate_exchange_rate_exa.png]]<br>
 On high-priced items the exalted value is displayed
 
-[[/img/evaluate_exchange_rate_chaos.png]]
+[[/img/evaluate_exchange_rate_chaos.png]]<br>
 ...but you can switch the displayed currency by scrolling while hovering the currency icon.
 
 #### Figures
