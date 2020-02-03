@@ -5,4 +5,4 @@ The command modules lets you bind game commands to customisable shortcuts. There
 
 ## Settings
 
-[[/img/general_settings.png]]
+[[/img/command_settings.png]]

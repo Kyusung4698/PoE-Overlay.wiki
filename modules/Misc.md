@@ -11,9 +11,9 @@ There are two commands available to display the hovered item at the [PoE Wiki](h
 
 ### Stash
 
-The navigation feature lets you scroll through stash tabs outside of the actual stash by using `CmdOrCtrl + Scroll`.
+The navigation feature lets you scroll through tabs outside of the actual stash by using `CmdOrCtrl + Scroll`.
 
-Another useful feature is the highlight. It lets you filter the stash tab by pressing `CmdOrCtrl + F` while hovering over the item.
+Another useful feature is highlight. It lets you filter the stash tab by pressing `CmdOrCtrl + F` while hovering over the item.
 
 ## Settings
 
