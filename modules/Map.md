@@ -25,7 +25,7 @@ These information are provided by [PoE Wiki/Map](https://pathofexile.gamepedia.c
 
 All mod warnings are customisable and therefore adaptable to your character!
 
-[[/img/map_stat_warnings.png]]
+[[/img/map_stat_warnings.gif]]
 
 ## Settings
 
