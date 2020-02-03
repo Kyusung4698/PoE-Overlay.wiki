@@ -10,7 +10,7 @@ The evaluate module provides a game look-alike ui for the evaluation of items. U
 
 #### Properties
 
-[[/img/evaluate_exchange_props.png]]
+[[/img/evaluate_props.png]]
 
 ##### DPS
 
@@ -22,7 +22,7 @@ DPS values are calculated and displayed.
 
 ##### Item Level
 
-[[/img/evaluate_exchange_props_lvl.png]]<br>
+[[/img/evaluate_props_lvl.png]]<br>
 
 The item level is filterable by range which can be changed by scrolling while hovering. This can also be added by default param in the settings.
 
@@ -36,7 +36,7 @@ All additional properties are displayed and are filterable with the exact value 
 
 #### Sockets
 
-[[/img/evaluate_exchange_sockets.png]]<br>
+[[/img/evaluate_sockets.png]]<br>
 
 Sockets can be added as filter by clicking on the socket. To select all at once you can hold `Shift` while clicking. The same applies to links. Also both can be added by defaults as well.
 
