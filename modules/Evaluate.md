@@ -54,17 +54,21 @@ Influences are added by default.
 
 #### Exchange Rate
 
-The exchange rate is displayed by using data of the last 7 days.
+##### Common Items
+
 [[/img/evaluate_exchange_rate.png]]
+The exchange rate is displayed by using data of the last 7 days.
 
-The amount can be switched on click of the icon:
 [[/img/evaluate_exchange_rate_switch.png]]
+The amount can be switched by clicking the icon.
 
-On high-priced items its better to display the exalted value.
-[[/img/evaluate_exchange_rate_chaos.png]]
+##### Currency
 
-but you can switch the displayed currency by scrolling while hovering the currency icon.
 [[/img/evaluate_exchange_rate_exa.png]]
+On high-priced items the exalted value is displayed
+
+[[/img/evaluate_exchange_rate_chaos.png]]
+...but you can switch the displayed currency by scrolling while hovering the currency icon.
 
 #### Figures
 
@@ -74,7 +78,7 @@ but you can switch the displayed currency by scrolling while hovering the curren
 * Median - The centered value of all values.
 * Mode - The most common value.
 
-Clicking on the currency icon will open the search in a in-game browser. Holding `Ctrl` while clicking will open it in your default browser.
+Clicking the currency icon will open the search in an in-game browser. Holding `Ctrl` while clicking opens the default browser instead.
 
 ### Graph
 
