@@ -10,6 +10,7 @@ The evaluate module provides a game look-alike ui for the evaluation of items. U
     + [Exchange Rate](#exchange-rate)
     + [Figures](#figures)
     + [Graph](#graph)
+    + [List](#list)
     + [Fast-Tagging](#fast-tagging)
   * [Evaluate Translate](#evaluate-translate)
 - [Settings](#settings)
@@ -107,6 +108,10 @@ Also you can switch the displayed currency by scrolling while hovering the curre
 * x-axis currency amount
 * y-axis item count per currency amount
 * hovering the bar will display the total amount
+
+#### List
+
+[[/img/evaluate_list.png]]
 
 #### Fast-Tagging
 
