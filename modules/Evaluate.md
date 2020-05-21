@@ -56,7 +56,7 @@ Sockets can be added as filter by clicking on the socket. To select all at once 
 
 [[/img/evaluate_mod_range.gif]]<br>
 
-* In order to modify the range you scroll ([Won't work in Win7](https://github.com/Kyusung4698/PoE-Overlay/issues/319#issuecomment-600262827)) while hovering. 
+* In order to modify the range you scroll while hovering. 
     * Holding `Alt` will change the step size to 0.1
     * Holding `Shift` will change the step size to 5
 * Value can be enable by `Right Click`
